@@ -6,7 +6,7 @@
 # Pinned by digest; Dependabot's docker ecosystem keeps version + digest current together.
 # Same Go line as gitops-reverser, so the two repositories can share code without a toolchain
 # mismatch (the golang image sets GOTOOLCHAIN=local: this Go is the only Go there is).
-FROM golang:1.27.3-bookworm@sha256:dc0963f32053e4bc451d24d87e3892d42d01021b61f093e98eb95c0352bb84b0 AS ci
+FROM golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS ci
 
 ENV DEBIAN_FRONTEND=noninteractive
 
